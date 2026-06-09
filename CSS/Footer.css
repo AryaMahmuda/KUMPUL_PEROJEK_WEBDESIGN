@@ -1,0 +1,219 @@
+footer {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    background-color: #20411a;
+    /* Richer dark green for premium presentation contrast */
+    color: #e2ecd5;
+    font-family: "Barlow Semi Condensed", Arial, Helvetica, sans-serif;
+    margin: 0;
+    border: none;
+    border-radius: 0;
+    position: relative;
+    z-index: 10;
+    box-sizing: border-box;
+}
+
+.KOPERFOOT {
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 70px 5%;
+    box-sizing: border-box;
+}
+
+.BOXFOOT {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.SILVMATFOOT {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.SILVMATFOOT i {
+    font-size: 36px;
+    color: var(--KOLOR5);
+}
+
+.SILVMATFOOT h3 {
+    font-size: 26px;
+    font-weight: 700;
+    color: white;
+    letter-spacing: 1px;
+    margin: 0;
+}
+
+.DESKRIPFOOT {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #c9dbb9;
+    margin: 0;
+}
+
+.MEDSOSFOOT {
+    display: flex;
+    gap: 12px;
+    margin-top: 10px;
+}
+
+.MEDSOSFOOT a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background-color: var(--KOLOR1);
+    color: white;
+    border-radius: 50%;
+    font-size: 18px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    text-decoration: none;
+}
+
+.MEDSOSFOOT a:hover {
+    background-color: var(--KOLOR5);
+    color: var(--KOLOR1);
+    transform: translateY(-3px);
+}
+
+.BOXFOOT h4 {
+    font-size: 18px;
+    font-weight: 700;
+    color: white;
+    letter-spacing: 0.8px;
+    margin: 0 0 5px 0;
+    text-transform: uppercase;
+    position: relative;
+    display: inline-block;
+}
+
+.BOXFOOT h4::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 35px;
+    height: 2px;
+    background-color: var(--KOLOR5);
+}
+
+.DETALAMAT {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-top: 5px;
+}
+
+.DETALAMAT i {
+    font-size: 22px;
+    color: var(--KOLOR5);
+    margin-top: 2px;
+    flex-shrink: 0;
+}
+
+.DETALAMAT p {
+    font-size: 15px;
+    line-height: 1.5;
+    color: #c9dbb9;
+    margin: 0;
+}
+
+.ENDFOOT {
+    width: 100%;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 22px 5%;
+    display: flex;
+    gap: 20px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+.ENDFOOT p {
+    font-size: 15px;
+    letter-spacing: 0.8px;
+    color: #a8bc98;
+    margin: 0;
+    text-align: center;
+}
+
+
+.DEV-LINK {
+    color: var(--KOLOR5);
+    /* Menyerasikan warna hijau lemon aksen khas Silv Matcha */
+    text-decoration: none;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    text-decoration: none;
+}
+
+.DEV-LINK a {
+    color: var(--KOLOR5);
+    text-decoration: none;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+@media (max-width: 820px) {
+    .KOPERFOOT {
+        flex-direction: column !important;
+        gap: 35px !important;
+        padding: 50px 8% !important;
+    }
+
+    .BOXFOOT {
+        gap: 12px !important;
+    }
+
+    .MEDSOSFOOT {
+        margin-top: 5px !important;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .KOPERFOOT {
+        padding: 40px 6% !important;
+        gap: 30px !important;
+    }
+
+    .SILVMATFOOT h3 {
+        font-size: 22px !important;
+    }
+
+    .DESKRIPFOOT {
+        font-size: 14px !important;
+    }
+
+    .BOXFOOT h4 {
+        font-size: 16px !important;
+    }
+
+    .DETALAMAT i {
+        font-size: 20px !important;
+    }
+
+    .DETALAMAT p {
+        font-size: 13.5px !important;
+    }
+
+    .ENDFOOT {
+        padding: 18px 5% !important;
+    }
+
+    .ENDFOOT p {
+        font-size: 13px !important;
+    }
+}

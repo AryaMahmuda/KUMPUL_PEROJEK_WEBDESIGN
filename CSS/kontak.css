@@ -1,0 +1,244 @@
+:root {
+    --KOLOR1: #34622e;
+    --KOLOR2: #84b179;
+    --KOLOR3: #A2cB8b;
+    --KOLOR4: #C7EABB;
+    --KOLOR5: #E8F5BD;
+    --KOLOR6: #4c535b;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+#KONTAK {
+    display: block;
+    padding: 100px 15%;
+    background-color: white;
+    padding-bottom: -50px;
+
+     scroll-margin-top: 74px;
+
+}
+
+.JUDUL>h1 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 50px;
+    color: var(--KOLOR1);
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 100px;
+    font-style: italic;
+    /* position: relative; */
+}
+
+.BOXUTAMA {
+    display: flex;
+    /* flex-wrap: wrap; */
+    align-items: flex-start;
+    justify-content: center;
+    gap: 80px;
+    width: 100%;
+}
+
+.BOXXXXX1 {
+    display: block;
+    text-align: left;
+    background-color: transparent;
+    padding: 0;
+
+}
+
+
+.ELSOSMED {
+    display: flex;
+    align-items: center;
+    background-color: white;
+    border: 1px solid #eaeaea;
+    border-radius: 50px;
+    width: 250px;
+    margin-bottom: 15px;
+
+
+    height: 70px;
+    padding: 5px;
+    text-decoration: none;
+    color: var(--KOLOR1);
+    font-size: 20px;    
+    transition: 0.3s;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.04);
+}
+
+.ELSOSMED:hover {
+    border-color: var(--KOLOR1);
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(52, 98, 46, 0.15);
+}
+
+.SOSCON {
+    background-color: #f4f6f8;
+    border: none;
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    color: var(--KOLOR1);
+    transition: all 0.3s ease;
+}
+
+.ELSOSMED:hover .SOSCON {
+    background-color: var(--KOLOR1);
+    color: white;
+}
+
+.SOSKAL {
+    padding-left: 20px;
+    font-family: 'Barlow Semi Condensed', Arial, Helvetica, sans-serif;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    font-size: 22px;
+}
+
+
+
+.BOXXXXX2 {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    border-left: 2px dashed var(--KOLOR1);
+    padding-left:35px ;
+}
+
+
+form>label {
+    display: none;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.BUNGKUSINP {
+    position: relative;
+    width: 100%;
+}
+
+.BUNGKUSINP > i {
+    position: absolute;
+    left: 20px;
+    font-size: 26px;
+    color: #a0a0a0;
+    pointer-events: none;
+    transition: color 0.3s ease;
+}
+
+.BUNGKUSINP:first-child > i {
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.BUNGKUSINP:nth-child(2) > i {
+    top: 18px;
+}
+
+.BUNGKUSINP:focus-within > i {
+    color: var(--KOLOR1);
+}
+
+.BUNGKUSINP input {
+    width: 100%;
+    height: 60px;
+    outline:turquoise;
+    border-radius: 16px;
+    border: 2px solid transparent;
+    padding: 10px 20px 10px 60px;
+    display: block;
+    font-family: 'Barlow Semi Condensed', Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    font-weight: 500;
+    background-color: #f4f6f8;
+    color: #333;
+    transition: all 0.3s ease;
+}
+.BUNGKUSINP input:focus {
+    border-color: var(--KOLOR1);
+    background-color: white;
+    box-shadow: 0 8px 25px rgba(52, 98, 46, 0.1);
+}
+
+.BUNGKUSINP textarea {
+    width: 100%;
+    height: 180px;
+    border-radius: 16px;
+    border: 2px solid transparent;
+    padding: 18px 20px 18px 60px;
+    outline: none;
+    display: block;
+    resize: vertical;
+    max-height: 400px;
+    font-family: 'Barlow Semi Condensed', Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    font-weight: 500;
+    background-color: #f4f6f8;
+    color: #333;
+    transition: all 0.3s ease;
+}
+.BUNGKUSINP textarea:focus {
+    border-color: var(--KOLOR1);
+    background-color: white;
+    box-shadow: 0 8px 25px rgba(52, 98, 46, 0.1);
+}
+
+textarea::placeholder, input::placeholder {
+    color: #aaa;
+}
+
+form button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 10px;
+    width: 100%;
+    padding: 16px;
+    background-color: var(--KOLOR1);
+    color: white;
+    border: none;
+    border-radius: 16px;
+    border: 2px solid var(--KOLOR1);
+    cursor: pointer;
+    font-family: 'Barlow Semi Condensed', Arial, Helvetica, sans-serif;
+    font-weight: 700;
+    font-size: 20px;
+    transition: all 0.3s ease;
+    /* box-shadow: 0 8px 20px rgba(52, 98, 46, 0.2); */
+}
+
+form button:hover {
+    background-color: white;
+    color: var(--KOLOR1);
+    border: 2px solid var(--KOLOR1);
+    transform: translateY(-4px);
+}
+
+.JUDUL_PESAN {
+    font-family: 'Barlow Semi Condensed', Arial, Helvetica, sans-serif;
+    font-size: 28px;
+    color: var(--KOLOR1);
+    font-style: normal;
+    texxt-align: left;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 30px;
+    margin-top: 0;
+}
+.JUDUL_PESAN i {
+    font-size: 40px;
+    color: var(--KOLOR1);
+}
